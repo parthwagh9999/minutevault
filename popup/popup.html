@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>MinuteVault</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v10l4 2"/><circle cx="12" cy="12" r="10"/></svg></div>
+        <div><h1>MinuteVault</h1><span class="sub">Daily Site Time-Budgets</span></div>
+      </div>
+      <button class="btn" id="pauseTrackBtn" style="padding:5px 10px;font-size:11px">Pause 15m</button>
+    </header>
+
+    <div class="card row" id="pausedBanner" style="display:none;background:var(--accent-soft);border-color:var(--accent);padding:8px 12px">
+      <span id="pausedLbl" style="font-size:11.5px;font-weight:600;color:var(--accent)">Tracking paused</span>
+      <button class="btn btn-ghost" id="resumeTrackBtn" style="padding:2px 8px;font-size:11px">Resume</button>
+    </div>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Daily Site Budgets</span>
+        <div class="row" style="gap:4px">
+          <button class="btn btn-ghost" id="restoreDefBtn" style="padding:3px 8px;font-size:11px">Restore Defaults</button>
+          <button class="btn btn-ghost" id="clearBudgetsBtn" style="padding:3px 8px;font-size:11px">Clear All</button>
+        </div>
+      </div>
+      <div class="row">
+        <input class="input" id="domInp" placeholder="Domain (e.g., youtube.com)">
+        <input class="input" id="minInp" type="number" min="1" max="480" value="20" style="width:72px">
+        <button class="btn btn-primary" id="addBtn">Set</button>
+      </div>
+      <div class="list" id="budgetList"></div>
+    </section>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Today's Top Active Sites</span>
+        <button class="btn btn-ghost" id="resetUsageBtn" style="padding:3px 8px;font-size:11px">Reset Today</button>
+      </div>
+      <div class="list" id="usageList"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
