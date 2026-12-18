@@ -6,6 +6,16 @@
 
 ![MinuteVault Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Time Budget Dashboard | 2. Custom Domain Caps |
+| :---: | :---: |
+| ![1. Time Budget Dashboard](docs/01-overview.png)<br>_Shows today's active domain usage against configured daily limits._ | ![2. Custom Domain Caps](docs/02-action.png)<br>_Add per-site daily minute budgets with visual progress bars._ |
+
+| 3. Usage Reset Controls | 4. Restore Defaults |
+| :---: | :---: |
+| ![3. Usage Reset Controls](docs/03-controls.png)<br>_Reset today's counters independently without deleting site budgets._ | ![4. Restore Defaults](docs/04-result.png)<br>_Restores starter budgets cleanly in one click._ |
+
 ## Overview
 Set daily minute budgets for distracting sites with gentle grayscale wind-downs. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -58,6 +68,10 @@ content/
   budget_guard.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
